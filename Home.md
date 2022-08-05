@@ -1,6 +1,7 @@
 Welcome to the Manhunt-SNPC wiki!
 
 Music
+I wanted to make a music system for the addon, but I scrapped it as it's too much for me.
 
 Use this addon.
 https://steamcommunity.com/sharedfiles/filedetails/?id=104603291
